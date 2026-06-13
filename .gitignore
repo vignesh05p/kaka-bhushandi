@@ -1,0 +1,9 @@
+data/
+logs/
+run/
+*.spool.jsonl
+*.tmp
+__pycache__/
+.env
+venv/
+.venv/

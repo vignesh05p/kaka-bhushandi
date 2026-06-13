@@ -1,0 +1,31 @@
+project_root: /home/vignesh/kaka-bhushandi
+
+day_boundary:
+  hour: 8
+  minute: 0
+
+logging:
+  log_file: "{project_root}/logs/kaka-bhushundi.log"
+  max_bytes: 10485760  # 10 MB limit before rotation
+  backup_count: 5      # Keep 5 rotated logs
+  level: INFO
+
+intake:
+  socket_path: "{project_root}/run/intake.sock"
+  spool_dir: "{project_root}/logs/spool"
+
+data_dir: "{project_root}/data"
+
+privacy:
+  private_mode: false
+  excluded_apps:
+    - keepassxc
+    - gnome-keyring
+  excluded_domains:
+    - accounts.google.com
+    - login.microsoftonline.com
+    - bankofbaroda.in
+    - mail.proton.me
+  excluded_paths:
+    - ~/Private
+    - ~/.ssh
